@@ -1,0 +1,14 @@
+{
+  "name": "SABLE",
+  "short_name": "SABLE",
+  "description": "Private correspondence",
+  "start_url": "/app.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f0d0b",
+  "theme_color": "#e8a33d",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
